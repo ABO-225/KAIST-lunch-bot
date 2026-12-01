@@ -22,7 +22,7 @@ Is the premium set (6,500 KRW) really worth more than the salad bar (5,500 KRW)?
 I hate to look up and search for menu. 
 Now this program sends it to you on KakaoTalk, one click.
 
-<The best part> 
+[The best part is..]
 it boldly filters out namul and vegetable side dishes. 
 It tells you only about rice, soup, meat dishes, and bread, and skips the unnecessary sides.
 
