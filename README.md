@@ -12,4 +12,19 @@
 밥, 국, 고기반찬, 빵 정도만 알려준다. 불필요한 반찬은 생략.
 
 오늘도 우린 학식을 먹는다.
+
+"What should I eat?" — the HCI class savior that removes the dilemma.
+
+KAIST has three dining halls.
+East, West, and North.
+Every day, we face the same questions - Which hall? Which menu (salad bar or premium set??)
+Is the premium set (6,500 KRW) really worth more than the salad bar (5,500 KRW)?
+I hate to look up and search for menu. 
+Now this program sends it to you on KakaoTalk, one click.
+
+<The best part> 
+it boldly filters out namul and vegetable side dishes. 
+It tells you only about rice, soup, meat dishes, and bread, and skips the unnecessary sides.
+
+Today, too, we eat the cafeteria food.
 # 10시 반 수업의 구원자. KAIST-lunch-bot.
